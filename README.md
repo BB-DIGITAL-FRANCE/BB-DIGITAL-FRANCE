@@ -6,11 +6,15 @@ J’accompagne les artisans, les commerçants et les PME qui veulent être trouv
 
 [Découvrir BB DIGITAL France](https://bb-digital-solutions.web.app/) · [Échanger sur Malt](https://www.malt.fr/profile/brunobiolzi1) · [Voir mes prestations sur ComeUp](https://comeup.com/fr/@brunobiolzi)
 
-## Trois projets en pratique
+## Cinq projets en pratique
 
 | [![CRM et espace client](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client) | [![Qualification B2B](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python) | [![Audit SEO technique](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase) |
 | :---: | :---: | :---: |
 | [CRM et espace client](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client) | [Qualification B2B](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python) | [Audit SEO technique](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase) |
+
+| [![Instagram professionnel](https://github.com/BB-DIGITAL-FRANCE/instagram-acces-professionnel/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/instagram-acces-professionnel) | [![Archerie du Sud-Ouest](https://github.com/BB-DIGITAL-FRANCE/archerie-sud-ouest/raw/refs/heads/main/couverture.png)](https://github.com/BB-DIGITAL-FRANCE/archerie-sud-ouest) |
+| :---: | :---: |
+| [Instagram professionnel](https://github.com/BB-DIGITAL-FRANCE/instagram-acces-professionnel) | [Archerie du Sud-Ouest](https://github.com/BB-DIGITAL-FRANCE/archerie-sud-ouest) |
 
 ### CRM et espace client
 
@@ -45,6 +49,18 @@ J’ai étudié pourquoi certaines pages d’un site étaient difficiles à retr
 **Outils** · Google Search Console, Bing Webmaster Tools, PowerShell et Firebase Hosting
 
 [Consulter le diagnostic et reproduire les contrôles](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase)
+
+### Instagram professionnel et Meta Business Suite
+
+Un administrateur avait le contrôle total de sa page Facebook, mais le bouton **Enregistrer** restait grisé sur Instagram. Une infobulle m’a permis de repérer quel compte gérait les droits. J’ai rétabli l’accès total, vérifié son attribution puis reconnecté les deux comptes.
+
+[Voir les captures anonymisées avant et après l’intervention](https://github.com/BB-DIGITAL-FRANCE/instagram-acces-professionnel)
+
+### Archerie du Sud-Ouest et prix Talents BGE
+
+En 2017, j’ai ouvert une archerie à Muret. Pour organiser la boutique en ligne, je suis parti des questions que les archers me posaient au comptoir, du choix d’un premier arc au réglage du matériel de compétition. En 2018, j’ai été lauréat régional du concours Talents BGE en Occitanie, dans la catégorie Commerce.
+
+[Découvrir le magasin, le portrait vidéo et la remise du prix](https://github.com/BB-DIGITAL-FRANCE/archerie-sud-ouest)
 
 ## Parlons de votre projet
 
