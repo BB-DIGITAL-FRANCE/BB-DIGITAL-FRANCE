@@ -8,11 +8,17 @@ J’accompagne les artisans, les commerçants et les PME qui veulent être trouv
 
 ## Trois projets en pratique
 
+| [![CRM et espace client](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client) | [![Qualification B2B](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python) | [![Audit SEO technique](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase/raw/refs/heads/main/couverture.jpg)](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase) |
+| :---: | :---: | :---: |
+| [CRM et espace client](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client) | [Qualification B2B](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python) | [Audit SEO technique](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase) |
+
 ### CRM et espace client
 
 Comment permettre à un client de retrouver son dernier devis, de valider un livrable et de suivre ses factures au même endroit ? J’ai développé un espace qui réunit documents, contrats, rendez-vous et messagerie. Les clients, les partenaires et l’équipe commerciale disposent chacun d’une interface adaptée à leur rôle.
 
 **Technologies** · React, TypeScript, Tailwind CSS, Firebase Authentication et Cloud Firestore
+
+[Découvrir le coffre comptable et les critères de test](https://github.com/BB-DIGITAL-FRANCE/crm-espace-client)
 
 ### Automatisation et qualification de fichiers B2B
 
@@ -30,11 +36,15 @@ Cette sélection indique où commencer les vérifications. Avant de proposer un 
 
 **Outils** · Python, CSV, automatisation et contrôle qualité
 
+[Tester le script Python avec le CSV anonymisé](https://github.com/BB-DIGITAL-FRANCE/prospection-b2b-python)
+
 ### Audit SEO technique sur Firebase Hosting
 
 J’ai étudié pourquoi certaines pages d’un site étaient difficiles à retrouver dans les moteurs de recherche. J’ai contrôlé les réponses HTTP, testé les redirections après un changement d’adresse et comparé la lecture du plan du site par Google et Bing. Ce suivi permet de distinguer les erreurs à corriger sur le site des pages encore en attente d’indexation.
 
 **Outils** · Google Search Console, Bing Webmaster Tools, PowerShell et Firebase Hosting
+
+[Consulter le diagnostic et reproduire les contrôles](https://github.com/BB-DIGITAL-FRANCE/audit-seo-firebase)
 
 ## Parlons de votre projet
 
