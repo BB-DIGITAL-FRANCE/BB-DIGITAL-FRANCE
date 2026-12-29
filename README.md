@@ -1,16 +1,41 @@
-## Hi there 👋
+# Bruno Biolzi · BB DIGITAL France
 
-<!--
-**BB-DIGITAL-FRANCE/BB-DIGITAL-FRANCE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Développement web · Automatisation Python · SEO technique**
 
-Here are some ideas to get you started:
+J’accompagne les artisans, les commerçants et les PME qui veulent être trouvés en ligne, mieux suivre leurs clients ou gagner du temps sur les tâches répétitives. Fondateur de **BB DIGITAL France** et ancien dirigeant de l’Archerie du Sud-Ouest, j’ai aussi géré au quotidien un catalogue de produits, des commandes et un service après-vente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Découvrir BB DIGITAL France](https://bb-digital-solutions.web.app/) · [Échanger sur Malt](https://www.malt.fr/profile/brunobiolzi1) · [Voir mes prestations sur ComeUp](https://comeup.com/fr/@brunobiolzi)
+
+## Trois projets en pratique
+
+### CRM et espace client
+
+Comment permettre à un client de retrouver son dernier devis, de valider un livrable et de suivre ses factures au même endroit ? J’ai développé un espace qui réunit documents, contrats, rendez-vous et messagerie. Les clients, les partenaires et l’équipe commerciale disposent chacun d’une interface adaptée à leur rôle.
+
+**Technologies** · React, TypeScript, Tailwind CSS, Firebase Authentication et Cloud Firestore
+
+### Automatisation et qualification de fichiers B2B
+
+J’ai développé en Python des outils pour regrouper des fichiers CSV, normaliser les coordonnées et repérer les doublons. Pour un projet consacré aux artisans en France, j’ai structuré les données en **49 colonnes**, dont une priorité de contact, les points forts de l’entreprise et une piste pour engager la conversation.
+
+Sur un lot de **500 établissements**, j’ai pu isoler **37 entreprises** qui réunissaient trois critères dans le fichier.
+
+| Critère | Filtre appliqué |
+| --- | --- |
+| Réputation locale | Note de 4,5 sur 5 ou plus |
+| Nombre d’avis | Au moins 20 |
+| Site internet | Adresse web absente du fichier |
+
+Cette sélection indique où commencer les vérifications. Avant de proposer un site, je vérifie si l’entreprise en possède déjà un et comment ses clients la trouvent.
+
+**Outils** · Python, CSV, automatisation et contrôle qualité
+
+### Audit SEO technique sur Firebase Hosting
+
+J’ai étudié pourquoi certaines pages d’un site étaient difficiles à retrouver dans les moteurs de recherche. J’ai contrôlé les réponses HTTP, testé les redirections après un changement d’adresse et comparé la lecture du plan du site par Google et Bing. Ce suivi permet de distinguer les erreurs à corriger sur le site des pages encore en attente d’indexation.
+
+**Outils** · Google Search Console, Bing Webmaster Tools, PowerShell et Firebase Hosting
+
+## Parlons de votre projet
+
+Je travaille à distance avec des professionnels de Toulouse et de toute la France. Vous pouvez me décrire sur [Malt](https://www.malt.fr/profile/brunobiolzi1) une tâche qui vous prend du temps, un fichier à fiabiliser ou un problème de visibilité sur votre site.
